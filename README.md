@@ -8,8 +8,7 @@ Laser range-gated 3D imaging enables long-range anti-interference perception, an
 
 > **Note:** This paper is currently under review.
 >
-> - ✅ **Evaluation code** is publicly available in this repository.
-> - 🔒 **Pretrained weights** will be released upon acceptance of the paper.
+> - ✅ **code** is publicly available in this repository.
 >
 > We appreciate your interest and patience. Please star ⭐ this repo to stay updated.
 ```[cite: 4, 5]
